@@ -50,6 +50,7 @@ int main(int argc, const char * argv[]) {
 
 编辑appDelegate.m
 
+```
 #import "AppDelegate.h"
 
 @interface AppDelegate ()
@@ -80,6 +81,7 @@ int main(int argc, const char * argv[]) {
 
 @end
 
+```
 
 
 创建第一个ViewController
@@ -91,6 +93,7 @@ int main(int argc, const char * argv[]) {
 
 编辑HomeViewController
 
+```
 #import "HomeViewController.h"
 
 @interface HomeViewController ()
@@ -113,41 +116,44 @@ int main(int argc, const char * argv[]) {
 
 @end
 
+```
 再次编辑appdelete.m
 
-`#import "AppDelegate.h"`
-`#import "HomeViewController.h"`
-`@interface AppDelegate ()`
+```
+#import "AppDelegate.h"
+#import "HomeViewController.h"
+@interface AppDelegate ()
 
-`@property (nonatomic, strong) NSWindow *window;`
-`@property (nonatomic, strong) HomeViewController *homeVC;`
-`@end`
+@property (nonatomic, strong) NSWindow *window;
+@property (nonatomic, strong) HomeViewController *homeVC;
+@end
 
-`@implementation AppDelegate`
+@implementation AppDelegate
 
-`- (void)applicationDidFinishLaunching:(NSNotification *)aNotification {`
-    `// Insert code here to initialize your application`
-    `//`
-    `NSUInteger style =  NSWindowStyleMaskTitled | NSWindowStyleMaskClosable |NSWindowStyleMaskMiniaturizable | NSWindowStyleMaskResizable;`
-    `float w = [[NSScreen mainScreen] frame].size.width/2;`
-    `float h = [[NSScreen mainScreen] frame].size.height/2;`
-    `self.window = [[NSWindow alloc] initWithContentRect:NSMakeRect(0, 0, w, h) styleMask:style backing:NSBackingStoreBuffered defer:YES];`
-    `self.window.title = @"hello";`
+- (void)applicationDidFinishLaunching:(NSNotification *)aNotification {
+    // Insert code here to initialize your application
+    //
+    NSUInteger style =  NSWindowStyleMaskTitled | NSWindowStyleMaskClosable |NSWindowStyleMaskMiniaturizable | NSWindowStyleMaskResizable;
+    float w = [[NSScreen mainScreen] frame].size.width/2;
+    float h = [[NSScreen mainScreen] frame].size.height/2;
+    self.window = [[NSWindow alloc] initWithContentRect:NSMakeRect(0, 0, w, h) styleMask:style backing:NSBackingStoreBuffered defer:YES];
+    self.window.title = @"hello";
     
-    `[self.window makeKeyAndOrderFront:nil];`
-    `[self.window center];`
+    [self.window makeKeyAndOrderFront:nil];
+    [self.window center];
     
-    `self.homeVC = [[HomeViewController alloc] init];`
-    `[self.window setContentViewController:self.homeVC];`
+    self.homeVC = [[HomeViewController alloc] init];
+    [self.window setContentViewController:self.homeVC];
     
-`}`
+}
 
 
-`- (void)applicationWillTerminate:(NSNotification *)aNotification {`
-    `// Insert code here to tear down your application`
-`}`
+- (void)applicationWillTerminate:(NSNotification *)aNotification {
+    // Insert code here to tear down your application
+}
 
 
-`@end`
+@end
+```
 
 运行一下，看看效果吧
