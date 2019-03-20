@@ -34,6 +34,7 @@ Application 下 选择 cooca App
 ### 编写代码
 
 编辑main.m
+
 #import <Cocoa/Cocoa.h>
 #import "AppDelegate.h"
 int main(int argc, const char * argv[]) {
@@ -45,6 +46,7 @@ int main(int argc, const char * argv[]) {
 }
 
 编辑appDelegate.m
+
 #import "AppDelegate.h"
 
 @interface AppDelegate ()
@@ -85,6 +87,7 @@ int main(int argc, const char * argv[]) {
 ![](https://upload-images.jianshu.io/upload_images/842182-bca8eac465f20b4b.png?imageMogr2/auto-orient/strip%7CimageView2/2/w/732/format/webp)
 
 编辑HomeViewController
+
 #import "HomeViewController.h"
 
 @interface HomeViewController ()
@@ -108,6 +111,7 @@ int main(int argc, const char * argv[]) {
 @end
 
 再次编辑appdelete.m
+
 #import "AppDelegate.h"
 #import "HomeViewController.h"
 @interface AppDelegate ()
