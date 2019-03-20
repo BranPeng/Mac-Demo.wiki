@@ -35,6 +35,7 @@ Application 下 选择 cooca App
 
 编辑main.m
 
+`
 #import <Cocoa/Cocoa.h>
 #import "AppDelegate.h"
 int main(int argc, const char * argv[]) {
@@ -44,6 +45,7 @@ int main(int argc, const char * argv[]) {
     app.delegate = delegate;
     return NSApplicationMain(argc, argv);
 }
+`
 
 编辑appDelegate.m
 
